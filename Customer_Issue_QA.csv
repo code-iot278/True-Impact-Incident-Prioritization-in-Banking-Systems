@@ -1,0 +1,61 @@
+Issue Category,Question,Answer
+Fraud / Unauthorized,What is an unauthorized transaction?,A transaction done without your permission is called unauthorized.
+Fraud / Unauthorized,How do I report fraud?,Immediately block your card and inform customer support.
+Fraud / Unauthorized,Will I get a refund for fraud?,"Yes, after investigation, eligible fraud amounts are refunded."
+Fraud / Unauthorized,How long does fraud investigation take?,Usually 7–10 working days.
+Fraud / Unauthorized,Can fraud happen even with OTP?,"Yes, if OTP is shared unknowingly."
+Fraud / Unauthorized,How can I block my card?,Use mobile app or call customer care.
+Fraud / Unauthorized,Should I file a police complaint?,Only if bank requests it for investigation.
+Fraud / Unauthorized,What details are needed to report fraud?,"Transaction ID, date, and amount."
+Fraud / Unauthorized,Can fraud repeat on the same card?,"Yes, until the card is blocked."
+Fraud / Unauthorized,How to stay safe from fraud?,"Never share OTP, PIN, or CVV."
+Payment & Billing Issues,Why is payment pending?,It may be under processing due to bank delay.
+Payment & Billing Issues,Money debited but bill unpaid?,Wait 3–5 days or contact support.
+Payment & Billing Issues,Why charged twice?,It could be a duplicate transaction error.
+Payment & Billing Issues,How to raise billing complaint?,Provide transaction details to support.
+Payment & Billing Issues,Will extra amount be refunded?,"Yes, after verification."
+Payment & Billing Issues,Why bill amount is higher?,Includes taxes or late charges.
+Payment & Billing Issues,Can I cancel a bill payment?,"No, completed payments cannot be canceled."
+Payment & Billing Issues,Payment failed but amount deducted?,Amount will be auto-reversed.
+Payment & Billing Issues,Billing history missing?,It may be a temporary system issue.
+Payment & Billing Issues,How to download bill receipt?,Use app or merchant portal.
+Transaction Declined,Why transaction declined?,Insufficient balance or limit exceeded.
+Transaction Declined,OTP correct but declined?,Bank server issue may occur.
+Transaction Declined,Declined but money deducted?,It will be reversed automatically.
+Transaction Declined,How long for reversal?,24–72 hours.
+Transaction Declined,International transaction declined?,International usage may be disabled.
+Transaction Declined,"Card working earlier, now declined?",Temporary bank restriction possible.
+Transaction Declined,POS transaction declined?,Merchant machine error possible.
+Transaction Declined,Online transaction declined?,E-commerce may be blocked.
+Transaction Declined,Can I retry transaction?,"Yes, after some time."
+Transaction Declined,Who to contact?,Bank customer support.
+Merchant Dispute & Refund,What is a merchant dispute?,Disagreement over a transaction.
+Merchant Dispute & Refund,Item not received?,Contact merchant first.
+Merchant Dispute & Refund,Wrong item received?,Raise refund request with merchant.
+Merchant Dispute & Refund,Refund not received?,Check refund status with merchant.
+Merchant Dispute & Refund,How long refund takes?,5–10 working days.
+Merchant Dispute & Refund,Can bank help with refund?,"Yes, if merchant fails."
+Merchant Dispute & Refund,How to raise dispute?,Through bank app or customer care.
+Merchant Dispute & Refund,Is dispute chargeable?,Usually free of cost.
+Merchant Dispute & Refund,Can dispute be canceled?,"Yes, if resolved."
+Merchant Dispute & Refund,Refund failed?,Amount will be reprocessed.
+Technical / Network / OTP Issues,OTP not received?,Check network and retry.
+Technical / Network / OTP Issues,OTP expired?,Request a new OTP.
+Technical / Network / OTP Issues,App not opening?,Update or reinstall app.
+Technical / Network / OTP Issues,Payment page stuck?,Network issue may occur.
+Technical / Network / OTP Issues,Server down?,Wait and retry later.
+Technical / Network / OTP Issues,OTP delayed?,Telecom network delay.
+Technical / Network / OTP Issues,Wrong OTP error?,Ensure latest OTP is used.
+Technical / Network / OTP Issues,Multiple OTP requests?,Avoid frequent requests.
+Technical / Network / OTP Issues,SMS blocked?,Check phone settings.
+Technical / Network / OTP Issues,App crashing?,Clear cache or update app.
+Card Limit & EMI Issues,Why transaction limit exceeded?,Card limit is insufficient.
+Card Limit & EMI Issues,How to increase card limit?,Request via app or customer care.
+Card Limit & EMI Issues,What is EMI option?,Convert big payments into monthly installments.
+Card Limit & EMI Issues,EMI not available?,Transaction not eligible.
+Card Limit & EMI Issues,EMI request rejected?,Low available credit limit.
+Card Limit & EMI Issues,Can debit card have EMI?,Only on supported banks.
+Card Limit & EMI Issues,EMI conversion time?,Instant or within 24 hours.
+Card Limit & EMI Issues,Can EMI be canceled?,Depends on bank policy.
+Card Limit & EMI Issues,EMI interest applied?,"Yes, as per bank terms."
+Card Limit & EMI Issues,How to check EMI status?,Use banking app.
